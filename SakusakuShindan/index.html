@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="iPhoneの重さや通信不調を根拠付きで切り分けるサクサク診断">
+<title>サクサク診断</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:#172033;background:#f6f8fc}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:920px;margin:auto;padding:28px 20px 64px}
+.hero{background:white;border-radius:28px;padding:44px 28px;box-shadow:0 18px 50px rgba(28,47,91,.09)}
+.badge{display:inline-block;background:#e9f2ff;color:#1265b7;padding:7px 12px;border-radius:999px;font-weight:700}
+h1{font-size:clamp(40px,9vw,72px);line-height:1;margin:24px 0 16px}h2{margin-top:42px}
+.lead{font-size:20px;line-height:1.7;color:#4e5c73;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.card{background:white;padding:22px;border-radius:20px;box-shadow:0 10px 30px rgba(28,47,91,.07)}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px}a{color:#1265b7;font-weight:700;text-decoration:none}
+footer{margin-top:44px;color:#718096;font-size:14px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<span class="badge">iPhone動作不調診断</span>
+<h1>サクサク診断</h1>
+<p class="lead">「なんだか重い」を、発熱・空き容量・電力設定・通信応答から切り分け、根拠と安全な対処方法を表示します。</p>
+<nav>
+<a href="./privacy/">プライバシーポリシー</a>
+<a href="./support/">サポート・FAQ</a>
+</nav>
+</section>
+<h2>できること</h2>
+<section class="grid">
+<div class="card"><strong>端末状態を確認</strong><p>発熱状態、空き容量、低電力モード、充電状態を確認します。</p></div>
+<div class="card"><strong>通信応答を測定</strong><p>小さなHTTPSページへの応答を複数回測定し、通信由来の不調を切り分けます。</p></div>
+<div class="card"><strong>根拠と対処を表示</strong><p>測定・入力・推定を区別し、最初に試す行動を示します。</p></div>
+<div class="card"><strong>履歴と再診断</strong><p>対処前後を比較し、結果を家族や詳しい人へ共有できます。</p></div>
+</section>
+<h2>行わないこと</h2>
+<p>他のアプリのRAM解放、キャッシュ削除、強制終了、ウイルス除去、故障の確定診断は行いません。</p>
+<footer>© 2026 Kentaro Hamano. サクサク診断はAppleの公式アプリではありません。</footer>
+</main>
+</body>
+</html>
